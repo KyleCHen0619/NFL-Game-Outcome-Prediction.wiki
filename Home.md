@@ -2,7 +2,7 @@
 
 **CSE 2600: Introduction to Data Science and Engineering · Final Project · University of Connecticut**
 
-**Team:** _add all team member names_
+**Team:** Ohifeme Unuigboje & Kyle Chen Chen
 
 ## Table of Contents
 
