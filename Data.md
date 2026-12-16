@@ -6,8 +6,8 @@
 
 | Source | What we used it for |
 |---|---|
-| [NFLverse play-by-play data](https://github.com/nflverse/nflverse-data/releases/tag/pbp) | Main dataset: one row per play, 2015–2025 seasons |
-| [Pro Football Reference](https://www.pro-football-reference.com/years/2015/games.htm) | Independent check of selected game results and statistics |
+| [NFLverse play-by-play data](https://github.com/nflverse/nflverse-data/releases/tag/pbp) | Main dataset: one row per play, 2015–2025 seasons (regular season and playoffs) |
+| [nflfastR documentation](https://github.com/nflverse/nflfastR) | Description of how the play-by-play data is built and what each column means |
 
 ### Why this data is relevant
 
@@ -15,7 +15,7 @@ The question is about which team statistics go with winning, so we need the stat
 
 ### Why this data is believable
 
-- **Public and widely used.** NFLverse is an open-source project that publishes play-by-play data built from the NFL's own game feeds. It is the standard public source for NFL analytics work.
+- - **Public and widely used.** NFLverse is an open-source project whose play-by-play data is produced by its [nflfastR package](https://github.com/nflverse/nflfastR), which [accesses play-by-play data from nfl.com](https://cran.r-project.org/package=nflfastR). It is a standard public source for NFL analytics work.
 - **Checked against a second source.** For three 2015 games, the winners and turnover counts matched Pro Football Reference exactly (table below).
 - **Realistic totals.** After processing, an average game has about 489 passing yards and 229 rushing yards for both teams combined, in line with typical NFL games.
 - **Internal checks found no problems** (see [Validation](#validation) below).
